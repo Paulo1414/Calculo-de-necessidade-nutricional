@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"  lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Paciente</title>
+    <link rel="stylesheet" th:href="@{/style/style.css}">
+</head>
+<body>
+<div class="page-container">
+<header>
+    <h1>Editar Dieta</h1>
+</header>
+<div>
+
+    <br/>
+    <form action="#" th:action="@{/save}" th:object="${paciente}" method="post">
+        <table id="tabelaInteiraEditar">
+            <tr>
+                <td>Paciente ID</td>
+                <td><input type="text" th:field="*{id}" readonly="readonly"/></td>
+            </tr>
+            <tr>
+                <td>Paciente Nome</td>
+                <td><input type="text" th:field="*{nome}" pattern="^[a-zA-ZáàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" title="Preencha um nome com apenas letras" required/></td>
+            </tr>
+            <tr>
+                <td>Paciente Idade</td>
+                <td><input type="text" th:field="*{idade}" pattern="^[0-9.,]*$" title="campo precisa conter apenas numeros" required/></td>
+            </tr>
+            <tr>
+
+                <td>Paciente Genero</td>
+                <td><label >Selecione seu genero:</label><br>
+                    <select name="opcoes" th:field="*{genero}">
+                        <option value="Masculino">Masculino</option>
+                        <option value="Feminino">Feminino</option>
+                    </select>
+
+                </td>
+            </tr>
+            <tr>
+                <td>Paciente Peso</td>
+                <td><input type="text" th:field="*{peso}" pattern="^[0-9.,]*$" title="campo precisa conter apenas numeros"  required/></td>
+            </tr>
+            <tr>
+                <td>Paciente Altura</td>
+                <td><input type="text" th:field="*{altura}" pattern="^[0-9.,]*$" title="campo precisa conter apenas numeros" required/></td>
+            </tr>
+            <tr>
+                <td>Paciente IMC</td>
+                <td><input id="imc" type="text" th:field="*{resultado}" pattern="^[0-9.,]*$" title="campo precisa conter apenas numeros"/></td>
+            </tr>
+            <tr>
+                <td>Paciente CAF</td>
+                <td><input id="caf" type="text" th:field="*{CAF}" pattern="^[0-9.,]*$" title="campo precisa conter apenas numeros" /></td>
+            <tr>
+
+        </table>
+        <table id="tabelaBotao">
+            <tr>
+                <td id="btnSalvar"><button id="buttonS" type="submit">Save</button> </td>
+            </tr>
+        </table>
+
+    </form>
+
+    <table id="tbVoltar">
+        <tr>
+            <td id="btnVoltar"><button id="buttonV" type="submit" onclick="window.location.href='/'">Voltar</button> </td>
+        </tr>
+    </table>
+
+</div>
+</div>
+<script type="text/javascript" th:src="@{/style/script.js}"></script>
+</body>
+</html>

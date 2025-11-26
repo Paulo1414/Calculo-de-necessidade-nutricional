@@ -1,0 +1,180 @@
+/* body usa display flex
+organizado em colunas
+alinhando os itens ao centro
+com uma imagem que cobre a pagina inteira e
+não se repete */
+body{
+display:flex;
+flex-direction: column;
+align-items: center;
+  background-image: url("/style/images/conceito-de-dieta-apropriada-foto-de-top-view-de-prato-talheres-repolho-pimenta-toranja-nozes-halteres-e-fita-metrica-em-fundo-azul-pastel-isolado-com-espaco-vazio_352249-9715.avif");
+background-size: cover;
+        background-position: center center; /* Centers the image */
+        background-repeat: no-repeat;
+}
+
+/* suavizar transição entre as paginas */
+@view-transition {
+  navigation: auto;
+}
+header{
+
+        /* display flex em coluna alinhado ao centro com um espaço 
+        antes do topo */
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 150px;
+        padding: 10px;
+       
+}
+
+#Thead-container {
+
+    padding: 10px;
+
+
+    margin-top: 10px;
+}
+
+#Tbody-container {
+
+
+padding: 10px;
+margin-top: 10px;
+
+}
+
+#a-container {
+
+padding-left: 10px;
+}
+
+#pacienteAltura {
+
+
+}
+
+#valores {
+
+padding-left: 10px;
+}
+
+
+th, td {
+    padding: 8px 10px;
+     /* Adiciona algum espaço interno para melhor visualização */
+}
+
+/* #btnSalvar{
+
+} */
+
+/* design da tabela em que o botão se encontra */
+#tabelaBotao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 318px;
+
+
+}
+
+/* design do botao salvar */
+#buttonS {
+
+width: 100px;
+height: 30px;
+border-radius: 50%;
+}
+
+
+
+/* configuração do botão voltar */
+#tbVoltar {
+
+
+ display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 318px;
+
+}
+
+/* design do botão voltar */
+#buttonV {
+width: 100px;
+height: 30px;
+
+border-radius: 50%;
+}
+
+/* ao passar o mouse em cima da tag a, ele aumenta a fonte da letra */
+a:hover {
+  
+  font-size: 18px;
+}
+
+/* passar o mouse em cima do botão salvar ele aumenta de tamando */
+#buttonS:hover {
+
+    background-color: aqua;
+    transform: scale(1.2);
+}
+
+#buttonV:hover {
+
+    background-color: aqua;
+    transform: scale(1.2);
+}
+
+    @media screen and (min-width: 300px) {
+
+      .page-container{
+        max-width: 300px;
+      }
+
+    }
+
+       @media screen and (min-width: 640px) {
+
+      .page-container{
+        max-width: 640px;
+      }
+  
+   
+    }
+
+       @media screen and (min-width: 768px) {
+
+      .page-container{
+        max-width: 768px;
+      }
+   
+    }
+
+       @media screen and (min-width: 1024px) {
+
+      .page-container{
+        max-width: 1024px;
+      }
+   
+    }
+
+
+       @media screen and (min-width: 1280px) {
+
+      .page-container{
+        max-width: 1280px;
+      }
+   
+    }
+
+
+       @media screen and (min-width: 1536px) {
+
+      .page-container{
+        max-width: 1536px;
+      }
+   
+    }

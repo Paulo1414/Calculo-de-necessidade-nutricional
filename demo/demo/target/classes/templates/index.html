@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"  lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Area do paciente</title>
+    <link rel="stylesheet" th:href="@{/style/style.css}">
+</head>
+<body>
+<div class="page-container">
+<header>
+    <div id="titulo"><h1>Paciente</h1></div>
+
+    <div id="tituloLink"><a th:href="new">Calcular necessidade nutricional</a></div>
+</header>
+
+<div class="form-container">
+
+
+
+<div id="Thead-container">
+    <table>
+
+    </table>
+</div>
+    <div id="Tbody-container">
+     <table >
+         <tr >
+             <th>ID</th>
+             <th>Nome</th>
+             <th>Idade</th>
+             <th>Genero</th>
+             <th>Peso</th>
+             <th>Altura</th>
+             <th>Imc</th>
+             <th>Calculo</th>
+         </tr>
+    <tbody>
+    <tr th:each="paciente : ${listaPacientes}">
+
+        <td th:text="${paciente.id}">Paciente id</td>
+        <td th:text="${paciente.nome}">Paciente nome</td>
+        <td th:text="${paciente.idade}">Paciente idade</td>
+        <td th:text="${paciente.genero}">Paciente genero</td>
+        <td th:text="${paciente.peso}">Paciente peso</td>
+        <td id="pacienteAltura" th:text="${paciente.altura}">Paciente altura</td>
+
+
+        <td th:text="${paciente.resultado}">Paciente imc</td>
+        <td th:text="${paciente.calculoCalorico}">Paciente calculo</td>
+
+
+        <td>
+            <div id="a-container">
+            <a id="editar" th:href="@{'/edit/' + ${paciente.id}}">Editar</a>
+            <a id="excluir"  th:href="@{'/delete/' + ${paciente.id}}">Excluir</a>
+            </div>
+        </td>
+    </tr>
+    </tbody>
+
+</table>
+    </div>
+</div>
+</div>
+<footer>
+
+</footer>
+</body>
+</html>
+
+
