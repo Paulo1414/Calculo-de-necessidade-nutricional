@@ -7,7 +7,7 @@ body{
 display:flex;
 flex-direction: column;
 align-items: center;
-  background-image: url("/style/images/conceito-de-dieta-apropriada-foto-de-top-view-de-prato-talheres-repolho-pimenta-toranja-nozes-halteres-e-fita-metrica-em-fundo-azul-pastel-isolado-com-espaco-vazio_352249-9715.avif");
+  background-image: url("/style/images/fotoFundo.avif");
 background-size: cover;
         background-position: center center; /* Centers the image */
         background-repeat: no-repeat;
